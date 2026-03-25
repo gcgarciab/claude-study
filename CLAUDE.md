@@ -96,6 +96,8 @@ Prisma client is generated to `src/generated/prisma` (gitignored).
 
 ## Testing
 
+Vitest config is in `vitest.config.mts` file.
+
 Tests use Vitest with jsdom and React Testing Library. Test files live alongside source in `__tests__/` directories. The `vite-tsconfig-paths` plugin ensures `@/` aliases work in tests.
 
 ## AI SDK
