@@ -1,5 +1,5 @@
 ---
-name: "Release"
+name: "release"
 description: "Resilient commit pipeline that runs audit, tests, lint, generates commit message, and reports results. Use when ready to commit changes, shipping code, or running /release. Tracks progress across steps so it can resume without re-running completed phases."
 ---
 
